@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2244BB"/>
+      <stop offset="100%" stop-color="#071030"/>
+    </linearGradient>
+    <linearGradient id="gf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0C45C"/>
+      <stop offset="100%" stop-color="#9A6A10"/>
+    </linearGradient>
+  </defs>
+  <!-- Gold rim circle -->
+  <circle cx="16" cy="16" r="15.5" fill="#C9962A"/>
+  <!-- Navy face -->
+  <circle cx="16" cy="16" r="13.5" fill="url(#sf)"/>
+  <!-- Inner ring -->
+  <circle cx="16" cy="16" r="12.5" fill="none" stroke="#C9962A" stroke-width="0.5" opacity="0.5"/>
+  <!-- Shield -->
+  <path d="M16 5 C16 5 22 7 23 8 L23 16 Q23 21 16 23 Q9 21 9 16 L9 8 C10 7 16 5 16 5Z" fill="url(#sf)" stroke="#F0C45C" stroke-width="0.8"/>
+  <!-- W mark -->
+  <path d="M11 9.5 L12.2 16" stroke="url(#gf)" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <path d="M12.2 16 L13.4 12" stroke="url(#gf)" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <path d="M13.4 12 L16 18" stroke="url(#gf)" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <path d="M16 18 L18.6 12" stroke="url(#gf)" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <path d="M18.6 12 L19.8 16" stroke="url(#gf)" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <path d="M19.8 16 L21 9.5" stroke="url(#gf)" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <!-- WNT text -->
+  <text x="16" y="28.5" text-anchor="middle" font-family="serif" font-size="4" font-weight="bold" fill="#C9962A" letter-spacing="1.5">WNT</text>
+</svg>
